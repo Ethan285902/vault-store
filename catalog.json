@@ -2,23 +2,23 @@
   "name" : "My Games",
   "games" : [
     {
+      "developer" : "Ethan Leung",
+      "id" : "arenaduel",
+      "sizeBytes" : 5286161,
       "version" : "3.3",
       "title" : "ArenaDuel",
-      "sha256" : "76a7b1eb9c65416f63c0c75d66f7eb5881893acd18d59fb1a1ef1642f83c8441",
-      "sizeBytes" : 5286161,
-      "id" : "arenaduel",
-      "developer" : "Ethan Leung",
-      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/arenaduel-v3.3/arenaduel-3.3.zip"
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/arenaduel-v3.3/arenaduel-3.3.zip",
+      "sha256" : "76a7b1eb9c65416f63c0c75d66f7eb5881893acd18d59fb1a1ef1642f83c8441"
     },
     {
+      "developer" : "Ethan Leung",
+      "id" : "vinyl",
+      "sizeBytes" : 2678391,
       "version" : "1.0",
       "title" : "Vinyl",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/vinyl-v1.0/vinyl-1.0.zip",
       "description" : "Spotify Vinyl Player - Connects to Spotify",
-      "sha256" : "1d1f0bf8e1150f76e917dbcd016225952ecbdd95885b9303c1a03bce827054c6",
-      "sizeBytes" : 2678391,
-      "id" : "vinyl",
-      "developer" : "Ethan Leung",
-      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/vinyl-v1.0/vinyl-1.0.zip"
+      "sha256" : "270772dd6d94e08bcb8b5ac9d61a1366804b66205007ffa9de24dc00e37a00ca"
     }
   ]
 }
