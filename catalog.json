@@ -1,32 +1,40 @@
 {
-  "name" : "My Games",
   "games" : [
     {
-      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/arenaduel-v3.3/arenaduel-3.3.zip",
-      "sizeBytes" : 5286161,
+      "id" : "arenaduel",
       "developer" : "Ethan Leung",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/arenaduel-v3.3/arenaduel-3.3.zip",
       "version" : "3.3",
       "sha256" : "76a7b1eb9c65416f63c0c75d66f7eb5881893acd18d59fb1a1ef1642f83c8441",
-      "title" : "ArenaDuel",
-      "id" : "arenaduel"
+      "sizeBytes" : 5286161,
+      "title" : "ArenaDuel"
     },
     {
-      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/vinyl-v1.0/vinyl-1.0.zip",
-      "sizeBytes" : 2678391,
-      "developer" : "Ethan Leung",
-      "version" : "1.0",
-      "description" : "Spotify Vinyl Player - Connects to Spotify",
-      "title" : "Vinyl",
       "id" : "vinyl",
-      "sha256" : "270772dd6d94e08bcb8b5ac9d61a1366804b66205007ffa9de24dc00e37a00ca"
+      "developer" : "Ethan Leung",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/vinyl-v1.0/vinyl-1.0.zip",
+      "version" : "1.0",
+      "sha256" : "270772dd6d94e08bcb8b5ac9d61a1366804b66205007ffa9de24dc00e37a00ca",
+      "sizeBytes" : 2678391,
+      "description" : "Spotify Vinyl Player - Connects to Spotify",
+      "title" : "Vinyl"
     },
     {
-      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/flappy-golf-2-v2.0.21/flappy-golf-2-2.0.21.zip",
-      "sizeBytes" : 95051444,
-      "title" : "Flappy Golf 2",
       "version" : "2.0.21",
+      "title" : "Flappy Golf 2",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/flappy-golf-2-v2.0.21/flappy-golf-2-2.0.21.zip",
       "sha256" : "a5c6b6740432026d9cc778b2da9199673e60fd0a1ae6644970074beeaa00849a",
-      "id" : "flappy-golf-2"
+      "id" : "flappy-golf-2",
+      "sizeBytes" : 95051444
+    },
+    {
+      "version" : "1.18.8",
+      "title" : "The Battle for Wesnoth",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/the-battle-for-wesnoth-v1.18.8/the-battle-for-wesnoth-1.18.8.zip",
+      "sha256" : "443c7921fd7be46ceb94b1ac88c6c4f8c620751768fc782b51bb4ac6cc57dcb8",
+      "id" : "the-battle-for-wesnoth",
+      "sizeBytes" : 488132461
     }
-  ]
+  ],
+  "name" : "My Games"
 }
