@@ -1,66 +1,74 @@
 {
-  "name" : "My Games",
   "games" : [
     {
       "id" : "arenaduel",
-      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/arenaduel-v3.3/arenaduel-3.3.zip",
-      "developer" : "Ethan Leung",
       "title" : "ArenaDuel",
+      "developer" : "Ethan Leung",
+      "version" : "3.3",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/arenaduel-v3.3/arenaduel-3.3.zip",
       "sha256" : "76a7b1eb9c65416f63c0c75d66f7eb5881893acd18d59fb1a1ef1642f83c8441",
-      "sizeBytes" : 5286161,
-      "version" : "3.3"
+      "sizeBytes" : 5286161
     },
     {
       "description" : "Spotify Vinyl Player - Connects to Spotify",
       "id" : "vinyl",
-      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/vinyl-v1.0/vinyl-1.0.zip",
-      "developer" : "Ethan Leung",
       "title" : "Vinyl",
+      "developer" : "Ethan Leung",
+      "version" : "1.0",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/vinyl-v1.0/vinyl-1.0.zip",
       "sha256" : "270772dd6d94e08bcb8b5ac9d61a1366804b66205007ffa9de24dc00e37a00ca",
-      "sizeBytes" : 2678391,
-      "version" : "1.0"
+      "sizeBytes" : 2678391
     },
     {
-      "id" : "flappy-golf-2",
-      "sha256" : "a5c6b6740432026d9cc778b2da9199673e60fd0a1ae6644970074beeaa00849a",
-      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/flappy-golf-2-v2.0.21/flappy-golf-2-2.0.21.zip",
       "version" : "2.0.21",
+      "title" : "Flappy Golf 2",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/flappy-golf-2-v2.0.21/flappy-golf-2-2.0.21.zip",
       "sizeBytes" : 95051444,
-      "title" : "Flappy Golf 2"
+      "id" : "flappy-golf-2",
+      "sha256" : "a5c6b6740432026d9cc778b2da9199673e60fd0a1ae6644970074beeaa00849a"
     },
     {
-      "id" : "the-battle-for-wesnoth",
-      "sha256" : "443c7921fd7be46ceb94b1ac88c6c4f8c620751768fc782b51bb4ac6cc57dcb8",
-      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/the-battle-for-wesnoth-v1.18.8/the-battle-for-wesnoth-1.18.8.zip",
       "version" : "1.18.8",
+      "title" : "The Battle for Wesnoth",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/the-battle-for-wesnoth-v1.18.8/the-battle-for-wesnoth-1.18.8.zip",
       "sizeBytes" : 488132461,
-      "title" : "The Battle for Wesnoth"
+      "id" : "the-battle-for-wesnoth",
+      "sha256" : "443c7921fd7be46ceb94b1ac88c6c4f8c620751768fc782b51bb4ac6cc57dcb8"
     },
     {
       "description" : "App to help you study",
       "id" : "focus-lock",
-      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/focus-lock-v1.0/focus-lock-1.0.zip",
-      "developer" : "Ethan Leung",
       "title" : "Focus Lock",
-      "sha256" : "779e97a88170b1a85b95256c25c574fc7d7ecb7a0744deea587db37873c2ba16",
-      "sizeBytes" : 1257753,
-      "version" : "1.0"
-    },
-    {
-      "id" : "cubeconnect",
-      "sha256" : "bb5463202831d78a08bb3b611f497706261ba59da276fcf469cc9c3b33914cda",
-      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/cubeconnect-v1.0/cubeconnect-1.0.zip",
+      "developer" : "Ethan Leung",
       "version" : "1.0",
-      "sizeBytes" : 1051992,
-      "title" : "CubeConnect"
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/focus-lock-v1.0/focus-lock-1.0.zip",
+      "sha256" : "779e97a88170b1a85b95256c25c574fc7d7ecb7a0744deea587db37873c2ba16",
+      "sizeBytes" : 1257753
     },
     {
-      "id" : "roblox",
-      "sha256" : "42f65cbc1b482290857c4c1f044bec4165428a671a7bed3fe36fa1ffda7e039f",
-      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/roblox-v0.748.0.7481526/roblox-0.748.0.7481526.zip",
+      "version" : "1.0",
+      "title" : "CubeConnect",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/cubeconnect-v1.0/cubeconnect-1.0.zip",
+      "sizeBytes" : 1051992,
+      "id" : "cubeconnect",
+      "sha256" : "bb5463202831d78a08bb3b611f497706261ba59da276fcf469cc9c3b33914cda"
+    },
+    {
       "version" : "0.748.0.7481526",
+      "title" : "Roblox",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/roblox-v0.748.0.7481526/roblox-0.748.0.7481526.zip",
       "sizeBytes" : 152734745,
-      "title" : "Roblox"
+      "id" : "roblox",
+      "sha256" : "42f65cbc1b482290857c4c1f044bec4165428a671a7bed3fe36fa1ffda7e039f"
+    },
+    {
+      "version" : "0.3.0",
+      "title" : "LibreCorsa",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/librecorsa-v0.3.0/librecorsa-0.3.0.zip",
+      "sizeBytes" : 57806913,
+      "id" : "librecorsa",
+      "sha256" : "c4c17b6d526d96c020ec5229652eb1fa4303384c1ac5ceacb8e96efc56f9c731"
     }
-  ]
+  ],
+  "name" : "My Games"
 }
