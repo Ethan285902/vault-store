@@ -1,0 +1,14 @@
+{
+  "games" : [
+    {
+      "developer" : "Ethan Leung",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/arenaduel-v3.3/arenaduel-3.3.zip",
+      "sizeBytes" : 5286161,
+      "id" : "arenaduel",
+      "sha256" : "76a7b1eb9c65416f63c0c75d66f7eb5881893acd18d59fb1a1ef1642f83c8441",
+      "version" : "3.3",
+      "title" : "ArenaDuel"
+    }
+  ],
+  "name" : "My Games"
+}
