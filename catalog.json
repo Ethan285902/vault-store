@@ -3,56 +3,64 @@
   "games" : [
     {
       "id" : "arenaduel",
-      "title" : "ArenaDuel",
-      "sizeBytes" : 5286161,
       "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/arenaduel-v3.3/arenaduel-3.3.zip",
+      "developer" : "Ethan Leung",
+      "title" : "ArenaDuel",
       "sha256" : "76a7b1eb9c65416f63c0c75d66f7eb5881893acd18d59fb1a1ef1642f83c8441",
-      "version" : "3.3",
-      "developer" : "Ethan Leung"
+      "sizeBytes" : 5286161,
+      "version" : "3.3"
     },
     {
-      "id" : "vinyl",
       "description" : "Spotify Vinyl Player - Connects to Spotify",
-      "title" : "Vinyl",
+      "id" : "vinyl",
       "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/vinyl-v1.0/vinyl-1.0.zip",
+      "developer" : "Ethan Leung",
+      "title" : "Vinyl",
       "sha256" : "270772dd6d94e08bcb8b5ac9d61a1366804b66205007ffa9de24dc00e37a00ca",
       "sizeBytes" : 2678391,
-      "version" : "1.0",
-      "developer" : "Ethan Leung"
+      "version" : "1.0"
     },
     {
-      "sha256" : "a5c6b6740432026d9cc778b2da9199673e60fd0a1ae6644970074beeaa00849a",
       "id" : "flappy-golf-2",
-      "sizeBytes" : 95051444,
+      "sha256" : "a5c6b6740432026d9cc778b2da9199673e60fd0a1ae6644970074beeaa00849a",
       "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/flappy-golf-2-v2.0.21/flappy-golf-2-2.0.21.zip",
       "version" : "2.0.21",
+      "sizeBytes" : 95051444,
       "title" : "Flappy Golf 2"
     },
     {
-      "sha256" : "443c7921fd7be46ceb94b1ac88c6c4f8c620751768fc782b51bb4ac6cc57dcb8",
       "id" : "the-battle-for-wesnoth",
-      "sizeBytes" : 488132461,
+      "sha256" : "443c7921fd7be46ceb94b1ac88c6c4f8c620751768fc782b51bb4ac6cc57dcb8",
       "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/the-battle-for-wesnoth-v1.18.8/the-battle-for-wesnoth-1.18.8.zip",
       "version" : "1.18.8",
+      "sizeBytes" : 488132461,
       "title" : "The Battle for Wesnoth"
     },
     {
-      "id" : "focus-lock",
       "description" : "App to help you study",
-      "title" : "Focus Lock",
+      "id" : "focus-lock",
       "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/focus-lock-v1.0/focus-lock-1.0.zip",
+      "developer" : "Ethan Leung",
+      "title" : "Focus Lock",
       "sha256" : "779e97a88170b1a85b95256c25c574fc7d7ecb7a0744deea587db37873c2ba16",
       "sizeBytes" : 1257753,
-      "version" : "1.0",
-      "developer" : "Ethan Leung"
+      "version" : "1.0"
     },
     {
-      "sha256" : "bb5463202831d78a08bb3b611f497706261ba59da276fcf469cc9c3b33914cda",
       "id" : "cubeconnect",
-      "sizeBytes" : 1051992,
+      "sha256" : "bb5463202831d78a08bb3b611f497706261ba59da276fcf469cc9c3b33914cda",
       "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/cubeconnect-v1.0/cubeconnect-1.0.zip",
       "version" : "1.0",
+      "sizeBytes" : 1051992,
       "title" : "CubeConnect"
+    },
+    {
+      "id" : "roblox",
+      "sha256" : "42f65cbc1b482290857c4c1f044bec4165428a671a7bed3fe36fa1ffda7e039f",
+      "downloadURL" : "https://github.com/Ethan285902/vault-store/releases/download/roblox-v0.748.0.7481526/roblox-0.748.0.7481526.zip",
+      "version" : "0.748.0.7481526",
+      "sizeBytes" : 152734745,
+      "title" : "Roblox"
     }
   ]
 }
